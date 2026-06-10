@@ -1,5 +1,5 @@
 
-import { MessageCircle, Shapes, Ruler, ShieldAlert, Award } from "lucide-react";
+import { MessageCircle, Shapes, Ruler, ShieldAlert, Award, Leaf } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
@@ -54,27 +54,34 @@ export default function ProductsPage() {
       </section>
 
       <section className="py-32 px-6 max-w-7xl mx-auto">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {PRODUCTS.map((product) => (
-            <div key={product.id} className="bg-white border p-12 flex flex-col group hover:border-primary transition-all duration-500">
-              <div className="mb-12">
-                <product.icon className="w-20 h-20 text-primary opacity-20 group-hover:opacity-100 transition-opacity" />
+            <div key={product.id} className="bg-white border p-12 flex flex-col group hover:shadow-2xl hover:border-primary transition-all duration-500 relative">
+              <div className="absolute top-0 right-0 p-4 opacity-5 group-hover:opacity-10 transition-opacity">
+                 <product.icon className="w-32 h-32 text-black" />
               </div>
-              <div className="space-y-8 flex-1">
+              
+              <div className="mb-8 relative z-10">
+                <product.icon className="w-12 h-12 text-primary" />
+              </div>
+              
+              <div className="space-y-8 flex-1 relative z-10">
                 <div>
-                  <h2 className="text-4xl font-bold text-foreground mb-4">{product.title}</h2>
+                  <h2 className="text-3xl font-bold text-foreground mb-4">{product.title}</h2>
                   <p className="text-muted-foreground text-lg leading-relaxed font-light">{product.description}</p>
                 </div>
-                <div className="grid grid-cols-2 gap-8 text-base border-y py-6">
+                
+                <div className="grid grid-cols-2 gap-8 text-sm border-y py-6">
                   <div>
-                    <p className="text-black/40 font-medium mb-1 uppercase tracking-widest text-xs">الأبعاد</p>
+                    <p className="text-black/40 font-medium mb-1 uppercase tracking-widest text-[10px]">الأبعاد</p>
                     <p className="font-bold">{product.dimensions}</p>
                   </div>
                   <div>
-                    <p className="text-black/40 font-medium mb-1 uppercase tracking-widest text-xs">السماكة</p>
+                    <p className="text-black/40 font-medium mb-1 uppercase tracking-widest text-[10px]">السماكة</p>
                     <p className="font-bold">{product.thickness}</p>
                   </div>
                 </div>
+                
                 <div className="flex gap-4 pt-4">
                   <Button asChild className="flex-1 bg-primary text-white h-14 hover:bg-accent rounded-none">
                     <a href={getWhatsappUrl(product.title)} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2">

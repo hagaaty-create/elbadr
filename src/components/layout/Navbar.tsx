@@ -20,7 +20,7 @@ export function Navbar() {
 
   useEffect(() => {
     const handleScroll = () => {
-      setScrolled(window.scrollY > 50);
+      setScrolled(window.scrollY > 20);
     };
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
@@ -31,14 +31,17 @@ export function Navbar() {
       className={cn(
         "fixed top-0 left-0 right-0 z-[90] transition-all duration-500 px-6 md:px-12",
         scrolled 
-          ? "bg-white/95 backdrop-blur-md py-4 border-b border-neutral-100 shadow-md" 
-          : "bg-transparent py-10"
+          ? "bg-white/95 backdrop-blur-md py-4 border-b border-neutral-100 shadow-sm" 
+          : "bg-transparent py-8"
       )}
     >
       <div className="max-w-7xl mx-auto flex items-center justify-between">
         <Link href="/" className="group flex items-center gap-3">
           <div className="flex flex-col">
-            <span className="text-xl md:text-2xl font-black tracking-tighter text-[#111]">
+            <span className={cn(
+              "text-xl md:text-2xl font-black tracking-tighter transition-colors",
+              !scrolled ? "text-[#111]" : "text-[#111]"
+            )}>
               البدر <span className="text-primary">للخشب</span>
             </span>
             <span className="text-[7px] uppercase tracking-[0.4em] font-bold text-neutral-400">
@@ -53,14 +56,14 @@ export function Navbar() {
             <Link
               key={item.href}
               href={item.href}
-              className="text-[12px] font-bold uppercase tracking-[0.1em] text-neutral-600 hover:text-primary transition-colors"
+              className="text-[11px] font-bold uppercase tracking-[0.1em] text-neutral-600 hover:text-primary transition-colors"
             >
               {item.label}
             </Link>
           ))}
           <Link 
             href="/contact" 
-            className="bg-[#111] text-white px-8 py-3 text-[11px] font-bold tracking-widest hover:bg-primary transition-all duration-300 shadow-xl"
+            className="bg-[#111] text-white px-8 py-3 text-[10px] font-bold tracking-widest hover:bg-primary transition-all duration-300 shadow-xl"
           >
             اطلب عينتك
           </Link>
@@ -86,7 +89,7 @@ export function Navbar() {
               <Link
                 key={item.href}
                 href={item.href}
-                className="text-5xl font-black tracking-tighter text-[#111] hover:text-primary transition-colors"
+                className="text-4xl font-black tracking-tighter text-[#111] hover:text-primary transition-colors"
                 onClick={() => setIsOpen(false)}
               >
                 {item.label}

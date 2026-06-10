@@ -13,7 +13,7 @@ export default function Home() {
       <Navbar />
 
       {/* Hero Section */}
-      <section className="relative min-h-screen flex flex-col items-center justify-center px-6 pt-40 luxury-grid overflow-hidden">
+      <section className="relative min-h-[90vh] flex flex-col items-center justify-center px-6 pt-32 luxury-grid overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-transparent via-white/40 to-white"></div>
         
         <div className="relative z-10 text-center max-w-5xl space-y-12">
@@ -49,7 +49,7 @@ export default function Home() {
       </section>
 
       {/* Core Values */}
-      <section className="py-40 px-6 max-w-7xl mx-auto">
+      <section className="py-32 px-6 max-w-7xl mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-16 md:gap-24">
           {[
             { 
@@ -79,10 +79,10 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Featured Solutions */}
-      <section className="py-40 bg-[#0a0a0a] text-white">
+      {/* Featured Solutions in CARDS */}
+      <section className="py-32 bg-[#0a0a0a] text-white">
         <div className="max-w-7xl mx-auto px-6">
-          <div className="flex flex-col md:flex-row justify-between items-end gap-12 mb-32">
+          <div className="flex flex-col md:flex-row justify-between items-end gap-12 mb-24">
             <div className="space-y-6">
               <span className="text-primary font-bold tracking-[0.4em] uppercase text-[10px]">وش نقدم لك؟</span>
               <h2 className="text-4xl md:text-6xl font-bold tracking-tighter leading-tight">منتجات خشبية <br /> <span className="text-white/30 font-light italic">ما توفيها الكلمات.</span></h2>
@@ -92,17 +92,19 @@ export default function Home() {
             </Button>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-px bg-white/5 border border-white/5">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { id: "01", title: "ألواح MDF", desc: "الخيار الأول للأثاث المودرن، تشطيب ناعم وسماكات تلبي احتياجك." },
-              { id: "02", title: "خشب كونتر", desc: "للمطابخ والأبواب اللي تبيها تدوم، قوة وصلابة ضد الالتواء." },
-              { id: "03", title: "قشرة طبيعية", desc: "جمال الطبيعة بلمسة فخمة، قشرة أوروبية تجمّل جدرانك وأثاثك." },
-              { id: "04", title: "ألواح خاصة", desc: "مقاومة للحريق والرطوبة، للمشاريع اللي تطلب أعلى معايير السلامة." }
+              { id: "01", title: "ألواح MDF", desc: "الخيار الأول للأثاث المودرن، تشطيب ناعم وسماكات تلبي احتياجك.", icon: Shapes },
+              { id: "02", title: "خشب كونتر", desc: "للمطابخ والأبواب اللي تبيها تدوم، قوة وصلابة ضد الالتواء.", icon: Ruler },
+              { id: "03", title: "قشرة طبيعية", desc: "جمال الطبيعة بلمسة فخمة، قشرة أوروبية تجمّل جدرانك وأثاثك.", icon: Leaf },
+              { id: "04", title: "ألواح خاصة", desc: "مقاومة للحريق والرطوبة، للمشاريع اللي تطلب أعلى معايير السلامة.", icon: ShieldCheck }
             ].map((item, i) => (
-              <div key={i} className="bg-[#0a0a0a] p-16 md:p-20 space-y-8 hover:bg-neutral-900/50 transition-all duration-500">
-                <span className="text-primary font-mono text-sm tracking-widest">{item.id}</span>
-                <h3 className="text-4xl font-bold">{item.title}</h3>
-                <p className="text-white/50 text-lg font-light leading-relaxed">{item.desc}</p>
+              <div key={i} className="group bg-white/5 border border-white/10 p-10 space-y-8 hover:bg-primary/10 hover:border-primary/50 transition-all duration-500 relative overflow-hidden">
+                <div className="absolute top-0 left-0 w-1 h-0 bg-primary group-hover:h-full transition-all duration-500"></div>
+                <span className="text-primary font-mono text-xs tracking-widest block">{item.id}</span>
+                <item.icon className="w-10 h-10 text-primary opacity-40 group-hover:opacity-100 transition-opacity" />
+                <h3 className="text-2xl font-bold">{item.title}</h3>
+                <p className="text-white/50 text-sm font-light leading-relaxed">{item.desc}</p>
               </div>
             ))}
           </div>
