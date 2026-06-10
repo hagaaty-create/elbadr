@@ -27,7 +27,6 @@ export default function Home() {
           fill
           className="object-cover brightness-[0.4]"
           priority
-          data-ai-hint="wood factory"
         />
         <div className="relative z-10 text-center px-6 max-w-5xl animate-in fade-in slide-in-from-bottom-8 duration-1000">
           <h1 className="text-4xl md:text-7xl font-headline font-bold text-white mb-6 leading-tight">
@@ -56,7 +55,6 @@ export default function Home() {
               alt="Quality Wood"
               fill
               className="object-cover"
-              data-ai-hint="wood texture"
             />
           </div>
           <div className="space-y-8">
@@ -98,7 +96,6 @@ export default function Home() {
                     alt={product.description}
                     fill
                     className="object-cover group-hover:scale-105 transition-transform duration-500"
-                    data-ai-hint={product.imageHint}
                   />
                 </div>
                 <div className="p-6">
@@ -172,7 +169,6 @@ export default function Home() {
                 alt={project.description}
                 fill
                 className="object-cover opacity-80 group-hover:scale-110 group-hover:opacity-100 transition-all duration-700"
-                data-ai-hint={project.imageHint}
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex flex-col justify-end p-8">
                 <p className="text-white/60 text-sm mb-2">{project.description.includes('Riyadh') ? 'الرياض' : project.description.includes('Jeddah') ? 'جدة' : 'الدمام'}</p>

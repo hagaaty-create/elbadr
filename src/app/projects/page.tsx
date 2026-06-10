@@ -51,7 +51,6 @@ export default function ProjectsPage() {
                 alt={project.title}
                 fill
                 className="object-cover opacity-70 group-hover:scale-105 group-hover:opacity-100 transition-all duration-700"
-                data-ai-hint="luxury villa"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent p-8 flex flex-col justify-end translate-y-8 group-hover:translate-y-0 transition-transform duration-500">
                 <div className="space-y-2">

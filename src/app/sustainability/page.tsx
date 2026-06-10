@@ -29,7 +29,6 @@ export default function SustainabilityPage() {
               alt="Sustainable Forest"
               fill
               className="object-cover"
-              data-ai-hint="sustainable forest"
             />
           </div>
           <div className="space-y-10">

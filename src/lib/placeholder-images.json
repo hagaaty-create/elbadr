@@ -3,62 +3,62 @@
     {
       "id": "hero-factory",
       "description": "Luxury wood factory with advanced machinery",
-      "imageUrl": "https://picsum.photos/seed/albadr1/1920/1080",
-      "imageHint": "wood factory"
+      "imageUrl": "https://unilam.sa/wp-content/uploads/2023/04/Main-Banner-01-scaled.jpg",
+      "imageHint": ""
     },
     {
       "id": "about-wood",
       "description": "High-quality wood textures and craftsmanship",
-      "imageUrl": "https://picsum.photos/seed/albadr2/800/600",
-      "imageHint": "wood texture"
+      "imageUrl": "https://unilam.sa/wp-content/uploads/2023/04/About-Us.jpg",
+      "imageHint": ""
     },
     {
       "id": "product-mdf",
       "description": "Premium MDF panels stack",
-      "imageUrl": "https://picsum.photos/seed/albadr3/600/600",
-      "imageHint": "wood panel"
+      "imageUrl": "https://unilam.sa/wp-content/uploads/2023/04/MDF-Plain.jpg",
+      "imageHint": ""
     },
     {
       "id": "product-plywood",
       "description": "High-quality plywood sheets",
-      "imageUrl": "https://picsum.photos/seed/albadr4/600/600",
-      "imageHint": "plywood"
+      "imageUrl": "https://unilam.sa/wp-content/uploads/2023/04/Plywood.jpg",
+      "imageHint": ""
     },
     {
       "id": "product-veneer",
       "description": "Natural wood veneer finish",
-      "imageUrl": "https://picsum.photos/seed/albadr5/600/600",
-      "imageHint": "wood veneer"
+      "imageUrl": "https://unilam.sa/wp-content/uploads/2023/04/Natural-Veneer.jpg",
+      "imageHint": ""
     },
     {
       "id": "product-fire-resistant",
       "description": "Fire-resistant wood boards",
-      "imageUrl": "https://picsum.photos/seed/albadr6/600/600",
-      "imageHint": "safety wood"
+      "imageUrl": "https://unilam.sa/wp-content/uploads/2023/04/Fire-Retardant-MDF.jpg",
+      "imageHint": ""
     },
     {
       "id": "project-villa-riyadh",
       "description": "Luxury villa project in Riyadh using AlBadr wood",
-      "imageUrl": "https://picsum.photos/seed/albadr7/800/600",
-      "imageHint": "luxury villa"
+      "imageUrl": "https://unilam.sa/wp-content/uploads/2023/04/Project-01.jpg",
+      "imageHint": ""
     },
     {
       "id": "project-tower-jeddah",
       "description": "Modern tower interior in Jeddah",
-      "imageUrl": "https://picsum.photos/seed/albadr8/800/600",
-      "imageHint": "modern interior"
+      "imageUrl": "https://unilam.sa/wp-content/uploads/2023/04/Project-02.jpg",
+      "imageHint": ""
     },
     {
       "id": "project-office-dammam",
       "description": "Corporate office in Dammam with wood wall panels",
-      "imageUrl": "https://picsum.photos/seed/albadr9/800/600",
-      "imageHint": "office design"
+      "imageUrl": "https://unilam.sa/wp-content/uploads/2023/04/Project-03.jpg",
+      "imageHint": ""
     },
     {
       "id": "sustainability-forest",
       "description": "Managed sustainable forest",
-      "imageUrl": "https://picsum.photos/seed/albadr10/1200/800",
-      "imageHint": "sustainable forest"
+      "imageUrl": "https://unilam.sa/wp-content/uploads/2023/04/Sustainability.jpg",
+      "imageHint": ""
     }
   ]
 }

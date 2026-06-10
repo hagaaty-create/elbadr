@@ -5,7 +5,6 @@ import { Footer } from "@/components/layout/Footer";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 export default function AboutPage() {
-  const aboutImg = PlaceHolderImages.find(img => img.id === "about-wood");
   const factoryImg = PlaceHolderImages.find(img => img.id === "hero-factory");
 
   return (
@@ -53,7 +52,6 @@ export default function AboutPage() {
               alt="AlBadr Factory"
               fill
               className="object-cover"
-              data-ai-hint="wood factory"
             />
           </div>
         </div>

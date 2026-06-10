@@ -67,7 +67,6 @@ export default function ProductsPage() {
                   alt={product.title}
                   fill
                   className="object-cover group-hover:scale-110 transition-transform duration-700"
-                  data-ai-hint="wood panel"
                 />
               </div>
               <div className="p-8 lg:w-1/2 flex flex-col justify-center space-y-6">
