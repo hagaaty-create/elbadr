@@ -1,3 +1,64 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-factory",
+      "description": "Luxury wood factory with advanced machinery",
+      "imageUrl": "https://picsum.photos/seed/albadr1/1920/1080",
+      "imageHint": "wood factory"
+    },
+    {
+      "id": "about-wood",
+      "description": "High-quality wood textures and craftsmanship",
+      "imageUrl": "https://picsum.photos/seed/albadr2/800/600",
+      "imageHint": "wood texture"
+    },
+    {
+      "id": "product-mdf",
+      "description": "Premium MDF panels stack",
+      "imageUrl": "https://picsum.photos/seed/albadr3/600/600",
+      "imageHint": "wood panel"
+    },
+    {
+      "id": "product-plywood",
+      "description": "High-quality plywood sheets",
+      "imageUrl": "https://picsum.photos/seed/albadr4/600/600",
+      "imageHint": "plywood"
+    },
+    {
+      "id": "product-veneer",
+      "description": "Natural wood veneer finish",
+      "imageUrl": "https://picsum.photos/seed/albadr5/600/600",
+      "imageHint": "wood veneer"
+    },
+    {
+      "id": "product-fire-resistant",
+      "description": "Fire-resistant wood boards",
+      "imageUrl": "https://picsum.photos/seed/albadr6/600/600",
+      "imageHint": "safety wood"
+    },
+    {
+      "id": "project-villa-riyadh",
+      "description": "Luxury villa project in Riyadh using AlBadr wood",
+      "imageUrl": "https://picsum.photos/seed/albadr7/800/600",
+      "imageHint": "luxury villa"
+    },
+    {
+      "id": "project-tower-jeddah",
+      "description": "Modern tower interior in Jeddah",
+      "imageUrl": "https://picsum.photos/seed/albadr8/800/600",
+      "imageHint": "modern interior"
+    },
+    {
+      "id": "project-office-dammam",
+      "description": "Corporate office in Dammam with wood wall panels",
+      "imageUrl": "https://picsum.photos/seed/albadr9/800/600",
+      "imageHint": "office design"
+    },
+    {
+      "id": "sustainability-forest",
+      "description": "Managed sustainable forest",
+      "imageUrl": "https://picsum.photos/seed/albadr10/1200/800",
+      "imageHint": "sustainable forest"
+    }
+  ]
 }
