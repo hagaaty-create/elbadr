@@ -20,7 +20,7 @@ export function Navbar() {
 
   useEffect(() => {
     const handleScroll = () => {
-      setScrolled(window.scrollY > 20);
+      setScrolled(window.scrollY > 40);
     };
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
@@ -31,8 +31,8 @@ export function Navbar() {
       className={cn(
         "fixed top-0 left-0 right-0 z-[90] transition-all duration-500 px-6 md:px-12",
         scrolled 
-          ? "bg-white/95 backdrop-blur-md py-4 border-b border-neutral-100 shadow-sm" 
-          : "bg-transparent py-8"
+          ? "bg-white/95 backdrop-blur-md py-4 border-b border-neutral-100 shadow-md" 
+          : "bg-transparent py-10"
       )}
     >
       <div className="max-w-7xl mx-auto flex items-center justify-between">
@@ -40,7 +40,7 @@ export function Navbar() {
           <div className="flex flex-col">
             <span className={cn(
               "text-xl md:text-2xl font-black tracking-tighter transition-colors",
-              !scrolled ? "text-[#111]" : "text-[#111]"
+              scrolled ? "text-[#111]" : "text-[#111]"
             )}>
               البدر <span className="text-primary">للخشب</span>
             </span>
@@ -51,7 +51,7 @@ export function Navbar() {
         </Link>
 
         {/* Desktop Links */}
-        <div className="hidden md:flex items-center gap-12">
+        <div className="hidden md:flex items-center gap-10">
           {NAV_ITEMS.map((item) => (
             <Link
               key={item.href}

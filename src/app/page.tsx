@@ -13,7 +13,7 @@ export default function Home() {
       <Navbar />
 
       {/* Hero Section */}
-      <section className="relative min-h-[90vh] flex flex-col items-center justify-center px-6 pt-32 luxury-grid overflow-hidden">
+      <section className="relative min-h-[95vh] flex flex-col items-center justify-center px-6 pt-40 luxury-grid overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-transparent via-white/40 to-white"></div>
         
         <div className="relative z-10 text-center max-w-5xl space-y-12">
@@ -22,7 +22,7 @@ export default function Home() {
              <span className="text-primary font-bold tracking-[0.6em] uppercase text-xs md:text-sm block">إتقان . جودة . ثقة</span>
           </div>
           
-          <h1 className="text-5xl md:text-7xl lg:text-8xl font-black text-[#111] leading-[1.2] tracking-tighter">
+          <h1 className="text-5xl md:text-7xl lg:text-9xl font-black text-[#111] leading-[1.1] tracking-tighter">
             نفصّل لك <br /> <span className="text-primary font-light italic">عالمك الخشبي</span>
           </h1>
           
@@ -37,7 +37,7 @@ export default function Home() {
                 <ArrowLeft className="w-4 h-4 group-hover:-translate-x-2 transition-transform" />
               </Link>
             </Button>
-            <Button asChild variant="outline" size="lg" className="border-neutral-200 text-[#111] hover:bg-neutral-50 px-12 h-16 text-md rounded-none">
+            <Button asChild variant="outline" size="lg" className="border-neutral-200 bg-transparent text-[#111] hover:bg-neutral-50 px-12 h-16 text-md rounded-none">
               <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">خذ استشارة فنية</a>
             </Button>
           </div>
@@ -49,7 +49,7 @@ export default function Home() {
       </section>
 
       {/* Core Values */}
-      <section className="py-32 px-6 max-w-7xl mx-auto">
+      <section className="py-40 px-6 max-w-7xl mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-16 md:gap-24">
           {[
             { 
@@ -69,8 +69,8 @@ export default function Home() {
             }
           ].map((val, i) => (
             <div key={i} className="space-y-8 group text-center md:text-right">
-              <div className="w-16 h-16 border border-neutral-100 flex items-center justify-center mx-auto md:mr-0 group-hover:bg-primary group-hover:border-primary transition-all duration-500">
-                <val.icon className="w-6 h-6 text-neutral-400 group-hover:text-white transition-colors" />
+              <div className="w-14 h-14 border border-neutral-100 flex items-center justify-center mx-auto md:mr-0 group-hover:bg-primary group-hover:border-primary transition-all duration-500">
+                <val.icon className="w-5 h-5 text-neutral-400 group-hover:text-white transition-colors" />
               </div>
               <h3 className="text-3xl font-bold tracking-tight">{val.title}</h3>
               <p className="text-lg text-neutral-500 font-light leading-relaxed">{val.desc}</p>
@@ -80,14 +80,15 @@ export default function Home() {
       </section>
 
       {/* Featured Solutions in CARDS */}
-      <section className="py-32 bg-[#0a0a0a] text-white">
+      <section className="py-40 bg-[#0a0a0a] text-white">
         <div className="max-w-7xl mx-auto px-6">
           <div className="flex flex-col md:flex-row justify-between items-end gap-12 mb-24">
             <div className="space-y-6">
               <span className="text-primary font-bold tracking-[0.4em] uppercase text-[10px]">وش نقدم لك؟</span>
               <h2 className="text-4xl md:text-6xl font-bold tracking-tighter leading-tight">منتجات خشبية <br /> <span className="text-white/30 font-light italic">ما توفيها الكلمات.</span></h2>
             </div>
-            <Button asChild variant="outline" className="border-white/10 text-white hover:bg-white hover:text-black h-16 px-10 rounded-none text-md">
+            {/* Fixed visibility for Catalog button on dark background */}
+            <Button asChild className="border border-white/20 bg-transparent text-white hover:bg-white hover:text-black h-16 px-10 rounded-none text-md transition-colors">
               <Link href="/products">الكتالوج الكامل</Link>
             </Button>
           </div>
@@ -102,7 +103,7 @@ export default function Home() {
               <div key={i} className="group bg-white/5 border border-white/10 p-10 space-y-8 hover:bg-primary/10 hover:border-primary/50 transition-all duration-500 relative overflow-hidden">
                 <div className="absolute top-0 left-0 w-1 h-0 bg-primary group-hover:h-full transition-all duration-500"></div>
                 <span className="text-primary font-mono text-xs tracking-widest block">{item.id}</span>
-                <item.icon className="w-10 h-10 text-primary opacity-40 group-hover:opacity-100 transition-opacity" />
+                <item.icon className="w-8 h-8 text-primary opacity-40 group-hover:opacity-100 transition-opacity" />
                 <h3 className="text-2xl font-bold">{item.title}</h3>
                 <p className="text-white/50 text-sm font-light leading-relaxed">{item.desc}</p>
               </div>
@@ -121,7 +122,7 @@ export default function Home() {
             { icon: Leaf, label: "خشبنا من مصادر مستدامة" }
           ].map((item, i) => (
             <div key={i} className="text-center space-y-6 group">
-              <item.icon className="w-10 h-10 mx-auto text-neutral-200 group-hover:text-primary transition-colors duration-500" />
+              <item.icon className="w-8 h-8 mx-auto text-neutral-200 group-hover:text-primary transition-colors duration-500" />
               <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-neutral-400 group-hover:text-neutral-600 transition-colors">{item.label}</p>
             </div>
           ))}
