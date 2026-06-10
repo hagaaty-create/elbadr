@@ -9,15 +9,15 @@ const PRODUCTS = [
     id: "product-mdf",
     title: "ألواح MDF فاخرة",
     icon: Shapes,
-    description: "خشب هندسي أملس، مناسب للدهانات والتشطيبات الدقيقة. متوفر بسماكات متعددة.",
+    description: "خشب هندسي ناعم، يسهل عليك الدهان والتشطيب. متوفر بسماكات متنوعة لكل احتياجاتك.",
     dimensions: "1220 × 2440 مم",
     thickness: "12 - 25 مم",
   },
   {
     id: "product-plywood",
-    title: "ألواح خشب كونتر",
+    title: "خشب كونتر أصلي",
     icon: Ruler,
-    description: "قوي جداً ومقاوم للالتواء، مثالي للمطابخ والأثاث الثقيل والخزائن.",
+    description: "قوة وصلابة ما تمزح، مقاوم للالتواء ومثالي للمطابخ والأبواب الثقيلة.",
     dimensions: "1220 × 2440 مم",
     thickness: "18 مم",
   },
@@ -25,42 +25,40 @@ const PRODUCTS = [
     id: "product-veneer",
     title: "قشرة خشبية طبيعية",
     icon: Award,
-    description: "لمحة طبيعية فاخرة تعطي مظهراً أصيلاً للأثاث والكسوات الجدارية.",
+    description: "لمسة الطبيعة الفخمة اللي تعطي مظهر أصيل لجدرانك وأثاثك.",
     dimensions: "حسب الطلب",
     thickness: "0.6 مم",
   },
   {
     id: "product-fire-resistant",
-    title: "ألواح مقاومة للحريق",
+    title: "ألواح ضد الحريق",
     icon: ShieldAlert,
-    description: "ألواح معالجة كيميائياً مخصصة للمشاريع الكبيرة والمباني العامة لضمان السلامة.",
+    description: "ألواح معالجة خصيصاً للمشاريع الكبيرة لضمان أعلى مستويات الأمان.",
     dimensions: "1220 × 2440 مم",
     thickness: "15 - 18 مم",
   }
 ];
 
 export default function ProductsPage() {
-  const getWhatsappUrl = (productName: string) => `https://wa.me/966500000000?text=مرحباً، أرغب في الاستفسار عن منتج: ${productName}`;
+  const getWhatsappUrl = (productName: string) => `https://wa.me/966500000000?text=مرحباً، استفسار عن منتج: ${productName}`;
 
   return (
     <main className="min-h-screen bg-white">
       <Navbar />
       
-      {/* Page Header */}
       <section className="bg-[#0a0a0a] pt-56 pb-24 px-6 text-center">
         <div className="max-w-4xl mx-auto space-y-6">
-          <h1 className="text-5xl md:text-8xl font-bold text-white tracking-tighter">المجموعة <span className="text-primary">الفنية</span></h1>
-          <p className="text-white/60 text-xl font-light">ألواح خشبية هندسية مصنعة بدقة واحترافية تليق بأفخم التصاميم.</p>
+          <h1 className="text-5xl md:text-8xl font-bold text-white tracking-tighter">مجموعة <span className="text-primary">البدر</span></h1>
+          <p className="text-white/60 text-xl font-light">ألواح خشبية هندسية مصنعة بدقة تليق بمشاريعكم الفخمة.</p>
         </div>
       </section>
 
-      {/* Product List - Iconic Grid */}
       <section className="py-32 px-6 max-w-7xl mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
           {PRODUCTS.map((product) => (
             <div key={product.id} className="bg-white border p-12 flex flex-col group hover:border-primary transition-all duration-500">
               <div className="mb-12">
-                <product.icon className="w-24 h-24 text-primary opacity-20 group-hover:opacity-100 transition-opacity" />
+                <product.icon className="w-20 h-20 text-primary opacity-20 group-hover:opacity-100 transition-opacity" />
               </div>
               <div className="space-y-8 flex-1">
                 <div>
@@ -73,15 +71,15 @@ export default function ProductsPage() {
                     <p className="font-bold">{product.dimensions}</p>
                   </div>
                   <div>
-                    <p className="text-black/40 font-medium mb-1 uppercase tracking-widest text-xs">السماكات</p>
+                    <p className="text-black/40 font-medium mb-1 uppercase tracking-widest text-xs">السماكة</p>
                     <p className="font-bold">{product.thickness}</p>
                   </div>
                 </div>
                 <div className="flex gap-4 pt-4">
-                  <Button asChild className="flex-1 bg-primary text-white h-14 hover:bg-accent">
+                  <Button asChild className="flex-1 bg-primary text-white h-14 hover:bg-accent rounded-none">
                     <a href={getWhatsappUrl(product.title)} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2">
                       <MessageCircle className="w-5 h-5" />
-                      طلب عينة فنية
+                      اطلب عينة الحين
                     </a>
                   </Button>
                 </div>

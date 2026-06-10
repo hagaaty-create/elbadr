@@ -13,35 +13,35 @@ export function Footer() {
               <span className="text-3xl font-black tracking-tighter">البدر <span className="text-primary">للخشب</span></span>
             </Link>
             <p className="text-muted-foreground font-light leading-relaxed text-lg">
-              رواد توريد الخشب الهندسي في المملكة العربية السعودية منذ عام 2015. جودة بلا مساومة.
+              رواد توريد الخشب الهندسي في المملكة من عام 2015. جودة تبيض الوجه.
             </p>
           </div>
 
           {/* Nav */}
           <div className="space-y-8">
-            <h4 className="text-xs font-bold uppercase tracking-[0.3em] text-primary">الروابط</h4>
+            <h4 className="text-xs font-bold uppercase tracking-[0.3em] text-primary">روابط تهمك</h4>
             <ul className="space-y-4 font-bold text-sm">
-              <li><Link href="/about" className="hover:text-primary transition-colors">من نحن</Link></li>
+              <li><Link href="/about" className="hover:text-primary transition-colors">عن البدر</Link></li>
               <li><Link href="/products" className="hover:text-primary transition-colors">المنتجات</Link></li>
               <li><Link href="/sustainability" className="hover:text-primary transition-colors">الاستدامة</Link></li>
-              <li><Link href="/contact" className="hover:text-primary transition-colors">اتصل بنا</Link></li>
+              <li><Link href="/contact" className="hover:text-primary transition-colors">تواصل معنا</Link></li>
             </ul>
           </div>
 
           {/* Support */}
           <div className="space-y-8">
-            <h4 className="text-xs font-bold uppercase tracking-[0.3em] text-primary">الدعم الفني</h4>
+            <h4 className="text-xs font-bold uppercase tracking-[0.3em] text-primary">خدماتنا</h4>
             <ul className="space-y-4 font-bold text-sm">
               <li><button className="hover:text-primary">دعم المهندسين</button></li>
-              <li><button className="hover:text-primary">طلب كتالوج PDF</button></li>
-              <li><button className="hover:text-primary">الاستشارات الفنية</button></li>
+              <li><button className="hover:text-primary">طلب الكتالوج</button></li>
+              <li><button className="hover:text-primary">استشارات فنية</button></li>
               <li><button className="hover:text-primary">مبيعات الجملة</button></li>
             </ul>
           </div>
 
           {/* Contact */}
           <div className="space-y-8">
-            <h4 className="text-xs font-bold uppercase tracking-[0.3em] text-primary">تواصل معنا</h4>
+            <h4 className="text-xs font-bold uppercase tracking-[0.3em] text-primary">وين حنا؟</h4>
             <ul className="space-y-6 text-sm">
               <li className="flex gap-4">
                 <MapPin className="w-5 h-5 text-primary shrink-0" />

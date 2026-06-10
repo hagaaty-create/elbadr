@@ -6,13 +6,13 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 
 export default function Home() {
-  const whatsappUrl = "https://wa.me/966500000000?text=مرحباً، أرغب في استفسار عن منتجات البدر للخشب";
+  const whatsappUrl = "https://wa.me/966500000000?text=مرحباً، استفسار من موقع البدر للخشب";
 
   return (
     <main className="min-h-screen bg-white">
       <Navbar />
 
-      {/* Hero Section - Refined Spacing */}
+      {/* Hero Section */}
       <section className="relative min-h-screen flex flex-col items-center justify-center px-6 pt-40 luxury-grid overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-transparent via-white/40 to-white"></div>
         
@@ -23,22 +23,22 @@ export default function Home() {
           </div>
           
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-black text-[#111] leading-[1.2] tracking-tighter">
-            نصنع لغتـك <br /> <span className="text-primary font-light italic">الخشبيـة</span>
+            نفصّل لك <br /> <span className="text-primary font-light italic">عالمك الخشبي</span>
           </h1>
           
           <p className="text-lg md:text-xl text-neutral-500 font-light max-w-2xl mx-auto leading-relaxed">
-            الريادة في توريد وتصنيع أجود ألواح الخشب الهندسية والقشرة الطبيعية في المملكة العربية السعودية.
+            الرواد في توريد وتصنيع أجود ألواح الخشب الهندسية والقشرة الطبيعية بقلب المملكة. شغلنا يتكلم عنّا.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-6 pt-8">
             <Button asChild size="lg" className="bg-[#111] hover:bg-primary text-white px-12 h-16 text-md transition-all rounded-none group shadow-2xl">
               <Link href="/products" className="flex items-center gap-3">
-                استعراض المنتجات
+                شف منتجاتنا
                 <ArrowLeft className="w-4 h-4 group-hover:-translate-x-2 transition-transform" />
               </Link>
             </Button>
             <Button asChild variant="outline" size="lg" className="border-neutral-200 text-[#111] hover:bg-neutral-50 px-12 h-16 text-md rounded-none">
-              <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">طلب استشارة فنية</a>
+              <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">خذ استشارة فنية</a>
             </Button>
           </div>
         </div>
@@ -48,24 +48,24 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Core Values - Elegant Icons */}
+      {/* Core Values */}
       <section className="py-40 px-6 max-w-7xl mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-16 md:gap-24">
           {[
             { 
               icon: Shapes, 
-              title: "تنوع هندسي", 
-              desc: "نقدم حلولاً متكاملة من ألواح الـ MDF والكونتر بمواصفات عالمية تلبي احتياجات المصانع والمهندسين." 
+              title: "تنوعنا يفرق", 
+              desc: "حلول متكاملة من ألواح الـ MDF والكونتر بمواصفات عالمية تبيض الوجه قدام المهندسين والمصانع." 
             },
             { 
               icon: Ruler, 
-              title: "دقة متناهية", 
-              desc: "التزامنا بالمعايير الهندسية الدقيقة في كل لوح نمرره عبر خطوط إنتاجنا يضمن لك أفضل النتائج." 
+              title: "بالملّي نشتغل", 
+              desc: "دقتنا الهندسية في كل لوح نطلعه من المصنع تضمن لك جودة ما تتغير، وهذا سر ثقتنا." 
             },
             { 
               icon: Hammer, 
-              title: "حرفية الجيل", 
-              desc: "نجمع بين التقنيات الأوروبية الحديثة والخبرة المحلية العميقة في سوق الخشب السعودي." 
+              title: "خبرة أجيال", 
+              desc: "جامعين بين أحدث التقنيات الأوروبية والخبرة المحلية العميقة في سوق الخشب السعودي." 
             }
           ].map((val, i) => (
             <div key={i} className="space-y-8 group text-center md:text-right">
@@ -79,25 +79,25 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Featured Solutions Section */}
+      {/* Featured Solutions */}
       <section className="py-40 bg-[#0a0a0a] text-white">
         <div className="max-w-7xl mx-auto px-6">
           <div className="flex flex-col md:flex-row justify-between items-end gap-12 mb-32">
             <div className="space-y-6">
-              <span className="text-primary font-bold tracking-[0.4em] uppercase text-[10px]">منتجاتنا الرائدة</span>
-              <h2 className="text-4xl md:text-6xl font-bold tracking-tighter leading-tight">حلول خشبية <br /> <span className="text-white/30 font-light italic">تتحدى الزمن.</span></h2>
+              <span className="text-primary font-bold tracking-[0.4em] uppercase text-[10px]">وش نقدم لك؟</span>
+              <h2 className="text-4xl md:text-6xl font-bold tracking-tighter leading-tight">منتجات خشبية <br /> <span className="text-white/30 font-light italic">ما توفيها الكلمات.</span></h2>
             </div>
             <Button asChild variant="outline" className="border-white/10 text-white hover:bg-white hover:text-black h-16 px-10 rounded-none text-md">
-              <Link href="/products">كتالوج المنتجات</Link>
+              <Link href="/products">الكتالوج الكامل</Link>
             </Button>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-px bg-white/5 border border-white/5">
             {[
-              { id: "01", title: "ألواح MDF", desc: "خامة مثالية للأثاث العصري، متوفرة بسماكات متنوعة وتشطيبات فائقة النعومة." },
-              { id: "02", title: "خشب كونتر", desc: "المتانة القصوى للمطابخ والأبواب والرفوف الثقيلة، مقاوم للالتواء." },
-              { id: "03", title: "قشرة طبيعية", desc: "جمال الطبيعة في كل تفصيل، قشرة أوروبية فاخرة للكسوات الجدارية." },
-              { id: "04", title: "ألواح متخصصة", desc: "ألواح مقاومة للحريق والرطوبة للمشاريع التجارية والمباني العامة." }
+              { id: "01", title: "ألواح MDF", desc: "الخيار الأول للأثاث المودرن، تشطيب ناعم وسماكات تلبي احتياجك." },
+              { id: "02", title: "خشب كونتر", desc: "للمطابخ والأبواب اللي تبيها تدوم، قوة وصلابة ضد الالتواء." },
+              { id: "03", title: "قشرة طبيعية", desc: "جمال الطبيعة بلمسة فخمة، قشرة أوروبية تجمّل جدرانك وأثاثك." },
+              { id: "04", title: "ألواح خاصة", desc: "مقاومة للحريق والرطوبة، للمشاريع اللي تطلب أعلى معايير السلامة." }
             ].map((item, i) => (
               <div key={i} className="bg-[#0a0a0a] p-16 md:p-20 space-y-8 hover:bg-neutral-900/50 transition-all duration-500">
                 <span className="text-primary font-mono text-sm tracking-widest">{item.id}</span>
@@ -113,10 +113,10 @@ export default function Home() {
       <section className="py-32 px-6 border-b border-neutral-50">
         <div className="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-16">
           {[
-            { icon: Factory, label: "صناعة محلية بمواصفات عالمية" },
+            { icon: Factory, label: "صناعة وطنية بمعايير عالمية" },
             { icon: ShieldCheck, label: "ضمان جودة معتمد" },
-            { icon: Timer, label: "التزام بمواعيد التوريد" },
-            { icon: Leaf, label: "استدامة في مصادر الخشب" }
+            { icon: Timer, label: "دقة في مواعيد التوريد" },
+            { icon: Leaf, label: "خشبنا من مصادر مستدامة" }
           ].map((item, i) => (
             <div key={i} className="text-center space-y-6 group">
               <item.icon className="w-10 h-10 mx-auto text-neutral-200 group-hover:text-primary transition-colors duration-500" />
@@ -126,14 +126,14 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Minimal CTA */}
+      {/* CTA */}
       <section className="py-40 bg-primary text-white text-center px-6 overflow-hidden relative">
         <div className="absolute top-0 right-0 w-80 h-80 bg-white/5 rounded-full -translate-y-1/2 translate-x-1/2 blur-3xl"></div>
         <div className="max-w-4xl mx-auto space-y-12 relative z-10">
-          <h2 className="text-5xl md:text-8xl font-black tracking-tighter">فلنبدأ قصة نجاح جديدة.</h2>
-          <p className="text-xl md:text-2xl font-light opacity-80">نحن هنا لتوفير الدعم الفني واللوجستي لمشروعك القادم.</p>
+          <h2 className="text-5xl md:text-8xl font-black tracking-tighter">نبي نكون جزء من مشروعك.</h2>
+          <p className="text-xl md:text-2xl font-light opacity-80">فريقنا جاهز يدعمك فنيّاً ولوجستيّاً في أي وقت.</p>
           <Button asChild size="lg" className="bg-white text-[#111] hover:bg-neutral-100 h-20 px-16 text-xl font-bold rounded-none shadow-2xl">
-            <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">تواصل معنا الآن</a>
+            <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">تواصل معنا الحين</a>
           </Button>
         </div>
       </section>

@@ -4,8 +4,8 @@ import './globals.css';
 import { MessageCircle } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: 'AlBadr Woodworks | البدر للخشب - إتقان الخشب، فن الثقة',
-  description: 'شركة رائدة في منتجات الأخشاب الفاخرة في المملكة العربية السعودية.',
+  title: 'البدر للخشب | AlBadr Woodworks - إتقان، جودة، ثقة',
+  description: 'الرواد في منتجات الأخشاب الفاخرة بقلب المملكة العربية السعودية.',
 };
 
 export default function RootLayout({
@@ -13,7 +13,7 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const whatsappUrl = "https://wa.me/966500000000?text=مرحباً، أرغب في استفسار عن منتجات البدر للخشب";
+  const whatsappUrl = "https://wa.me/966500000000?text=مرحباً، استفسار من موقع البدر للخشب";
 
   return (
     <html lang="ar" dir="rtl">
@@ -34,7 +34,7 @@ export default function RootLayout({
           aria-label="Contact on WhatsApp"
         >
           <MessageCircle className="w-8 h-8" />
-          <span className="max-w-0 overflow-hidden group-hover:max-w-xs group-hover:mr-2 transition-all duration-500 whitespace-nowrap font-bold">تحدث معنا</span>
+          <span className="max-w-0 overflow-hidden group-hover:max-w-xs group-hover:mr-2 transition-all duration-500 whitespace-nowrap font-bold">تواصلوا معنا</span>
         </a>
       </body>
     </html>

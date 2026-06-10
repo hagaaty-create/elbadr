@@ -8,10 +8,10 @@ import { cn } from "@/lib/utils";
 
 const NAV_ITEMS = [
   { label: "الرئيسية", href: "/" },
-  { label: "من نحن", href: "/about" },
-  { label: "المنتجات", href: "/products" },
+  { label: "عن البدر", href: "/about" },
+  { label: "منتجاتنا", href: "/products" },
   { label: "الاستدامة", href: "/sustainability" },
-  { label: "اتصل بنا", href: "/contact" },
+  { label: "تواصل معنا", href: "/contact" },
 ];
 
 export function Navbar() {
@@ -62,7 +62,7 @@ export function Navbar() {
             href="/contact" 
             className="bg-[#111] text-white px-8 py-3 text-[11px] font-bold tracking-widest hover:bg-primary transition-all duration-300 shadow-xl"
           >
-            اطلب عينات
+            اطلب عينتك
           </Link>
         </div>
 
@@ -72,7 +72,7 @@ export function Navbar() {
         </button>
       </div>
 
-      {/* Full-screen Mobile Menu */}
+      {/* Mobile Menu */}
       {isOpen && (
         <div className="fixed inset-0 bg-white z-[100] flex flex-col p-12 animate-in fade-in slide-in-from-top duration-500">
           <div className="flex justify-between items-center mb-20">

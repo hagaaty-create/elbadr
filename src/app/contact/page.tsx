@@ -8,27 +8,25 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 
 export default function ContactPage() {
-  const whatsappUrl = "https://wa.me/966500000000?text=مرحباً، أرغب في استفسار عن منتجات البدر للخشب";
+  const whatsappUrl = "https://wa.me/966500000000?text=مرحباً، استفسار من موقع البدر للخشب";
 
   return (
     <main className="min-h-screen bg-white">
       <Navbar />
       
-      {/* Page Header */}
       <section className="bg-[#111111] pt-40 pb-20 px-6 text-center">
         <div className="max-w-4xl mx-auto space-y-4">
-          <h1 className="text-4xl md:text-6xl font-headline font-bold text-white">اتصل بنا</h1>
-          <p className="text-white/60 text-lg">نحن هنا للإجابة على جميع استفساراتكم ومساعدتكم في مشاريعكم.</p>
+          <h1 className="text-4xl md:text-6xl font-headline font-bold text-white">حيّاكم الله</h1>
+          <p className="text-white/60 text-lg">موجودين دايم للرد على استفساراتكم ومساعدتكم في مشاريعكم.</p>
         </div>
       </section>
 
       <section className="py-24 px-6 max-w-7xl mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
-          {/* Contact Info */}
           <div className="space-y-12">
             <div className="space-y-4">
-              <h2 className="text-3xl font-headline font-bold text-primary">تواصل مباشر</h2>
-              <p className="text-muted-foreground">يمكنكم زيارة مكاتبنا أو التواصل معنا عبر القنوات التالية:</p>
+              <h2 className="text-3xl font-headline font-bold text-primary">تواصلوا معنا</h2>
+              <p className="text-muted-foreground">تقدرون تشرفونا في مكاتبنا أو تتواصلون معنا مباشرة:</p>
             </div>
 
             <div className="space-y-8">
@@ -37,7 +35,7 @@ export default function ContactPage() {
                   <MapPin className="w-6 h-6" />
                 </div>
                 <div>
-                  <h4 className="font-bold text-lg mb-1">الفرع الرئيسي - الرياض</h4>
+                  <h4 className="font-bold text-lg mb-1">المركز الرئيسي - الرياض</h4>
                   <p className="text-muted-foreground">المنطقة الصناعية، الرياض، المملكة العربية السعودية</p>
                 </div>
               </div>
@@ -47,7 +45,7 @@ export default function ContactPage() {
                   <Phone className="w-6 h-6" />
                 </div>
                 <div>
-                  <h4 className="font-bold text-lg mb-1">الهاتف والفاكس</h4>
+                  <h4 className="font-bold text-lg mb-1">رقم الهاتف</h4>
                   <p dir="ltr" className="text-muted-foreground">+966 11 000 0000</p>
                 </div>
               </div>
@@ -57,14 +55,14 @@ export default function ContactPage() {
                   <Mail className="w-6 h-6" />
                 </div>
                 <div>
-                  <h4 className="font-bold text-lg mb-1">البريد الإلكتروني</h4>
+                  <h4 className="font-bold text-lg mb-1">الإيميل</h4>
                   <p className="text-muted-foreground">sales@albadrowood.sa</p>
                 </div>
               </div>
             </div>
 
             <div className="pt-8 border-t">
-              <h4 className="font-bold text-lg mb-6">طلب استفسار فوري عبر واتساب</h4>
+              <h4 className="font-bold text-lg mb-6">استفسار سريع على الواتساب</h4>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Button asChild className="bg-primary hover:bg-accent text-white h-14 rounded-none flex-1">
                   <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2">
@@ -82,28 +80,27 @@ export default function ContactPage() {
             </div>
           </div>
 
-          {/* Contact Form */}
           <div className="bg-[#F5F5F5] p-10 lg:p-16">
-            <h3 className="text-2xl font-headline font-bold mb-8">أرسل لنا رسالة</h3>
+            <h3 className="text-2xl font-headline font-bold mb-8">خلونا نتواصل</h3>
             <form className="space-y-6">
               <div className="space-y-2">
-                <Label htmlFor="name">الاسم بالكامل</Label>
-                <Input id="name" placeholder="أدخل اسمك هنا" className="rounded-none bg-white border-none h-12" />
+                <Label htmlFor="name">اسمك الكريم</Label>
+                <Input id="name" placeholder="اكتب اسمك هنا" className="rounded-none bg-white border-none h-12" />
               </div>
               <div className="space-y-2">
-                <Label htmlFor="phone">رقم الجوال</Label>
+                <Label htmlFor="phone">رقم جوالك</Label>
                 <Input id="phone" placeholder="05XXXXXXXX" className="rounded-none bg-white border-none h-12" />
               </div>
               <div className="space-y-2">
-                <Label htmlFor="email">البريد الإلكتروني</Label>
+                <Label htmlFor="email">إيميلك (اختياري)</Label>
                 <Input id="email" type="email" placeholder="example@mail.com" className="rounded-none bg-white border-none h-12" />
               </div>
               <div className="space-y-2">
-                <Label htmlFor="message">تفاصيل الرسالة</Label>
-                <Textarea id="message" placeholder="اكتب رسالتك أو تفاصيل مشروعك هنا" className="rounded-none bg-white border-none min-h-[150px]" />
+                <Label htmlFor="message">وش تبي تستفسر عنه؟</Label>
+                <Textarea id="message" placeholder="اكتب تفاصيل مشروعك هنا وابشر بسعدك" className="rounded-none bg-white border-none min-h-[150px]" />
               </div>
-              <Button type="submit" className="w-full bg-[#111111] text-white hover:bg-primary h-14 rounded-none transition-colors">
-                إرسال الرسالة
+              <Button type="submit" className="w-full bg-[#111] text-white hover:bg-primary h-14 rounded-none transition-colors">
+                أرسل طلبك
               </Button>
             </form>
           </div>
