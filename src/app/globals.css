@@ -6,25 +6,25 @@
 @layer base {
   :root {
     --background: 0 0% 100%;
-    --foreground: 0 0% 6.7%;
+    --foreground: 20 14% 4%;
     --card: 0 0% 100%;
-    --card-foreground: 0 0% 6.7%;
+    --card-foreground: 20 14% 4%;
     --popover: 0 0% 100%;
-    --popover-foreground: 0 0% 6.7%;
-    --primary: 28 71% 39%; /* #AD611F */
+    --popover-foreground: 20 14% 4%;
+    --primary: 28 71% 39%; /* Gold/Wood tone */
     --primary-foreground: 0 0% 100%;
-    --secondary: 0 0% 96.1%;
+    --secondary: 0 0% 98%;
     --secondary-foreground: 28 71% 39%;
-    --muted: 0 0% 96.1%;
-    --muted-foreground: 0 0% 45.1%;
-    --accent: 358 50% 25%; /* #602022 Deep reddish-brown */
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 45%;
+    --accent: 358 50% 25%;
     --accent-foreground: 0 0% 100%;
-    --destructive: 0 84.2% 60.2%;
+    --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 98%;
-    --border: 0 0% 89.8%;
-    --input: 0 0% 89.8%;
+    --border: 0 0% 92%;
+    --input: 0 0% 92%;
     --ring: 28 71% 39%;
-    --radius: 0.25rem;
+    --radius: 0rem; /* Sharp edges for a modern look */
   }
 }
 
@@ -33,16 +33,19 @@
     @apply border-border;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground font-tajawal;
     font-feature-settings: "rlig" 1, "calt" 1;
-  }
-  h1, h2, h3, h4, h5, h6 {
-    @apply font-headline;
   }
 }
 
-.text-luxury {
-  background: linear-gradient(to right, #AD611F, #602022);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+.bg-texture {
+  background-color: #ffffff;
+  background-image: radial-gradient(#AD611F 0.5px, transparent 0.5px), radial-gradient(#AD611F 0.5px, #ffffff 0.5px);
+  background-size: 20px 20px;
+  background-position: 0 0,10px 10px;
+  opacity: 0.03;
+}
+
+.text-gradient {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-accent;
 }

@@ -11,9 +11,8 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        body: ['Inter', 'sans-serif'],
-        headline: ['Poppins', 'sans-serif'],
-        code: ['monospace'],
+        tajawal: ['Tajawal', 'sans-serif'],
+        headline: ['Tajawal', 'sans-serif'],
       },
       colors: {
         background: 'hsl(var(--background))',

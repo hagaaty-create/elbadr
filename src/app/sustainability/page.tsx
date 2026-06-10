@@ -1,73 +1,55 @@
 
-import Image from "next/image";
-import { Leaf, Recycle, Wind, ShieldCheck } from "lucide-react";
+import { Leaf, Recycle, Wind, ShieldCheck, Sun, Droplets } from "lucide-react";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 export default function SustainabilityPage() {
-  const forestImg = PlaceHolderImages.find(img => img.id === "sustainability-forest");
-
   return (
     <main className="min-h-screen bg-white">
       <Navbar />
       
       {/* Page Header */}
-      <section className="bg-[#111111] pt-40 pb-20 px-6 text-center">
-        <div className="max-w-4xl mx-auto space-y-4">
-          <h1 className="text-4xl md:text-6xl font-headline font-bold text-white">الاستدامة</h1>
-          <p className="text-white/60 text-lg">نحن نؤمن بأن المستقبل الأخضر يبدأ من اختيار الموارد المسؤولة.</p>
+      <section className="bg-[#0a0a0a] pt-56 pb-24 px-6 text-center">
+        <div className="max-w-4xl mx-auto space-y-6">
+          <h1 className="text-5xl md:text-8xl font-bold text-white tracking-tighter">الالتزام <span className="text-primary">الأخضر</span></h1>
+          <p className="text-white/60 text-xl font-light">لأننا نستعير هذه الأرض من أطفالنا، لا نرثها من أجدادنا.</p>
         </div>
       </section>
 
-      {/* Hero Sustainability */}
-      <section className="py-24 px-6 max-w-7xl mx-auto">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-          <div className="relative aspect-square lg:aspect-[4/3] rounded-sm overflow-hidden shadow-2xl">
-            <Image
-              src={forestImg?.imageUrl || ""}
-              alt="Sustainable Forest"
-              fill
-              className="object-cover"
-            />
+      {/* Iconic Sustainability */}
+      <section className="py-32 px-6 max-w-7xl mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-24 items-center">
+          <div className="relative aspect-square bg-secondary flex items-center justify-center p-24 border border-primary/5">
+             <div className="relative w-full h-full border-2 border-primary/20 flex items-center justify-center">
+                <Leaf className="w-40 h-40 text-primary opacity-20 absolute" />
+                <Sun className="w-20 h-20 text-primary animate-pulse" />
+             </div>
           </div>
-          <div className="space-y-10">
-            <div className="space-y-4">
-              <h2 className="text-3xl font-headline font-bold text-primary">التزامنا تجاه الكوكب</h2>
-              <p className="text-lg text-muted-foreground leading-relaxed">
-                في البدر للخشب، لا نكتفي بتقديم أفضل المنتجات فحسب، بل نلتزم أيضاً بضمان أن عملياتنا تترك أثراً إيجابياً على البيئة. نحن نتبع بروتوكولات صارمة في اختيار مصادر الأخشاب وإدارة النفايات.
+          <div className="space-y-12">
+            <div className="space-y-6">
+              <h2 className="text-5xl font-bold">توازن <span className="text-primary">الطبيعة</span></h2>
+              <p className="text-xl text-muted-foreground leading-relaxed font-light">
+                في البدر للخشب، الاستدامة ليست مجرد شعار، بل هي بوصلة توجه كل قرار نتخذه. نحن نضمن أن كل متر مكعب من الخشب نستخدمه يأتي من مصادر تحترم دورة حياة الطبيعة.
               </p>
             </div>
             
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
-              <div className="flex gap-4">
-                <Leaf className="w-8 h-8 text-primary shrink-0" />
-                <div className="space-y-2">
-                  <h4 className="font-bold">مصادر مسؤولة</h4>
-                  <p className="text-sm text-muted-foreground">نشتري الأخشاب فقط من الموردين الحاصلين على شهادات الاستدامة العالمية.</p>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-12">
+              {[
+                { icon: Leaf, title: "مصادر مسؤولة", desc: "أخشاب معتمدة من غابات مستدامة عالمياً." },
+                { icon: Recycle, title: "صفر نفايات", desc: "إعادة تدوير 90% من بقايا الإنتاج في صناعات أخرى." },
+                { icon: Wind, title: "هواء نقي", desc: "استخدام غراء بمواد عضوية متطايرة منخفضة جداً." },
+                { icon: Droplets, title: "حفظ الموارد", desc: "أنظمة تصنيع ذكية توفر في استهلاك الطاقة والمياه." }
+              ].map((item, i) => (
+                <div key={i} className="flex gap-6 items-start">
+                  <div className="w-12 h-12 bg-primary/5 text-primary flex items-center justify-center shrink-0">
+                    <item.icon className="w-6 h-6" />
+                  </div>
+                  <div className="space-y-2">
+                    <h4 className="font-bold text-lg">{item.title}</h4>
+                    <p className="text-sm text-muted-foreground font-light leading-relaxed">{item.desc}</p>
+                  </div>
                 </div>
-              </div>
-              <div className="flex gap-4">
-                <Recycle className="w-8 h-8 text-primary shrink-0" />
-                <div className="space-y-2">
-                  <h4 className="font-bold">تقليل النفايات</h4>
-                  <p className="text-sm text-muted-foreground">نقوم بإعادة تدوير بقايا الخشب لاستخدامها في تطبيقات صناعية أخرى.</p>
-                </div>
-              </div>
-              <div className="flex gap-4">
-                <Wind className="w-8 h-8 text-primary shrink-0" />
-                <div className="space-y-2">
-                  <h4 className="font-bold">مواد صديقة للبيئة</h4>
-                  <p className="text-sm text-muted-foreground">نستخدم غراء ومواد تشطيب ذات انبعاثات منخفضة من المواد العضوية المتطايرة.</p>
-                </div>
-              </div>
-              <div className="flex gap-4">
-                <ShieldCheck className="w-8 h-8 text-primary shrink-0" />
-                <div className="space-y-2">
-                  <h4 className="font-bold">كفاءة الطاقة</h4>
-                  <p className="text-sm text-muted-foreground">مصانعنا تعمل بأنظمة حديثة موفرة للطاقة لتقليل البصمة الكربونية.</p>
-                </div>
-              </div>
+              ))}
             </div>
           </div>
         </div>

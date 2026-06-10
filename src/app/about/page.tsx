@@ -1,76 +1,76 @@
 
-import Image from "next/image";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { History, Target, Eye, Quote } from "lucide-react";
 
 export default function AboutPage() {
-  const factoryImg = PlaceHolderImages.find(img => img.id === "hero-factory");
-
   return (
     <main className="min-h-screen bg-white">
       <Navbar />
       
       {/* Page Header */}
-      <section className="bg-[#111111] pt-40 pb-20 px-6 text-center">
-        <div className="max-w-4xl mx-auto space-y-4">
-          <h1 className="text-4xl md:text-6xl font-headline font-bold text-white">من نحن</h1>
-          <p className="text-white/60 text-lg">قصة شغف، إرث من الجودة، ومستقبل من الابتكار في عالم الأخشاب.</p>
+      <section className="bg-[#0a0a0a] pt-56 pb-24 px-6 text-center">
+        <div className="max-w-4xl mx-auto space-y-6">
+          <h1 className="text-5xl md:text-8xl font-bold text-white tracking-tighter">قصة <span className="text-primary">إرث</span></h1>
+          <p className="text-white/60 text-xl font-light">كيف بدأنا، وأين نقف، وما نعد به المستقبل.</p>
         </div>
       </section>
 
-      {/* History Section */}
-      <section className="py-24 px-6 max-w-7xl mx-auto">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-          <div className="space-y-8">
-            <h2 className="text-3xl md:text-4xl font-headline font-bold text-primary">تأسست لخدمة التميز</h2>
-            <p className="text-lg text-muted-foreground leading-relaxed">
-              تأسست شركة البدر للخشب في عام 2015 في مدينة الرياض، برؤية واضحة لتغيير مفهوم تجارة وصناعة الخشب في المملكة. بدأنا كموزعين للأخشاب الفاخرة، وسرعان ما تطورنا لنصبح منتجين ومصنعين بأحدث التقنيات العالمية.
-            </p>
-            <div className="grid grid-cols-2 gap-8 py-6">
-              <div className="space-y-2">
-                <span className="text-4xl font-bold text-primary">9+</span>
-                <p className="text-sm font-medium">سنوات من الخبرة</p>
-              </div>
-              <div className="space-y-2">
-                <span className="text-4xl font-bold text-primary">500+</span>
-                <p className="text-sm font-medium">مشروع مكتمل</p>
-              </div>
-              <div className="space-y-2">
-                <span className="text-4xl font-bold text-primary">2</span>
-                <p className="text-sm font-medium">مصانع (الرياض وجدة)</p>
-              </div>
-              <div className="space-y-2">
-                <span className="text-4xl font-bold text-primary">100%</span>
-                <p className="text-sm font-medium">رضا العملاء</p>
-              </div>
-            </div>
+      {/* Narrative Section */}
+      <section className="py-32 px-6 max-w-5xl mx-auto">
+        <div className="space-y-24">
+          <div className="text-center space-y-8">
+            <Quote className="w-16 h-16 text-primary/20 mx-auto" />
+            <h2 className="text-4xl md:text-6xl font-bold leading-tight">
+              نحن نؤمن بأن الخشب هو روح العمارة، ونحن حرّاس تلك الروح.
+            </h2>
           </div>
-          <div className="relative aspect-video lg:aspect-square">
-            <Image
-              src={factoryImg?.imageUrl || ""}
-              alt="AlBadr Factory"
-              fill
-              className="object-cover"
-            />
-          </div>
-        </div>
-      </section>
 
-      {/* Mission & Vision */}
-      <section className="py-24 bg-[#F5F5F5] px-6">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
-          <div className="bg-white p-12 shadow-sm space-y-6">
-            <h3 className="text-2xl font-headline font-bold text-accent">رؤيتنا</h3>
-            <p className="text-muted-foreground text-lg leading-relaxed">
-              أن نكون الخيار الأول والملهم لكل مصمم ومقاول في الشرق الأوسط، من خلال تقديم حلول خشبية هندسية تجمع بين الجمال والوظيفة والاستدامة.
-            </p>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
+             <div className="space-y-6">
+                <div className="flex items-center gap-4 text-primary">
+                   <History className="w-8 h-8" />
+                   <h3 className="text-2xl font-bold">تاريخ من الإتقان</h3>
+                </div>
+                <p className="text-xl text-muted-foreground font-light leading-relaxed">
+                  بدأت "البدر للخشب" في عام 2015 في مدينة الرياض، ليس كمجرد شركة لتجارة الخشب، بل كمشروع شغف لرفع معايير النجارة الهندسية في المنطقة.
+                </p>
+             </div>
+             <div className="space-y-6">
+                <div className="flex items-center gap-4 text-primary">
+                   <Target className="w-8 h-8" />
+                   <h3 className="text-2xl font-bold">رسالة واضحة</h3>
+                </div>
+                <p className="text-xl text-muted-foreground font-light leading-relaxed">
+                  توفير أجود أنواع الأخشاب المصنعة محلياً بمعايير عالمية، مع التركيز على الابتكار المستمر وبناء علاقات ثقة طويلة الأمد.
+                </p>
+             </div>
           </div>
-          <div className="bg-white p-12 shadow-sm space-y-6">
-            <h3 className="text-2xl font-headline font-bold text-accent">رسالتنا</h3>
-            <p className="text-muted-foreground text-lg leading-relaxed">
-              توفير أجود أنواع الأخشاب المصنعة محلياً بمعايير عالمية، مع التركيز على الابتكار المستمر وبناء علاقات ثقة طويلة الأمد مع عملائنا.
-            </p>
+
+          <div className="border-y py-24">
+             <div className="grid grid-cols-2 md:grid-cols-4 gap-12 text-center">
+                {[
+                  { label: "سنوات الخبرة", val: "9+" },
+                  { label: "مشاريع منجزة", val: "500+" },
+                  { label: "مصانع كبرى", val: "2" },
+                  { label: "رضا العملاء", val: "100%" }
+                ].map((stat, i) => (
+                  <div key={i} className="space-y-2">
+                    <span className="block text-5xl font-bold text-primary">{stat.val}</span>
+                    <span className="block text-sm text-muted-foreground uppercase tracking-widest">{stat.label}</span>
+                  </div>
+                ))}
+             </div>
+          </div>
+
+          <div className="bg-secondary/50 p-16 space-y-12 text-center">
+             <Eye className="w-12 h-12 text-primary mx-auto" />
+             <div className="space-y-6">
+                <h3 className="text-3xl font-bold">رؤيتنا للمستقبل</h3>
+                <p className="text-xl text-muted-foreground font-light max-w-2xl mx-auto leading-relaxed">
+                  أن نكون الاسم الأكثر موثوقية وإلهاماً في عالم الأخشاب الهندسية، ليس فقط في المملكة، بل في كامل منطقة الشرق الأوسط.
+                </p>
+             </div>
           </div>
         </div>
       </section>

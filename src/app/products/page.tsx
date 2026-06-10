@@ -1,43 +1,41 @@
 
-import Image from "next/image";
-import { MessageCircle } from "lucide-react";
+import { MessageCircle, Shapes, Ruler, ShieldAlert, Award } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 const PRODUCTS = [
   {
     id: "product-mdf",
     title: "ألواح MDF فاخرة",
+    icon: Shapes,
     description: "خشب هندسي أملس، مناسب للدهانات والتشطيبات الدقيقة. متوفر بسماكات متعددة.",
     dimensions: "1220 × 2440 مم",
     thickness: "12 - 25 مم",
-    image: PlaceHolderImages.find(img => img.id === "product-mdf")?.imageUrl
   },
   {
     id: "product-plywood",
     title: "ألواح خشب كونتر",
+    icon: Ruler,
     description: "قوي جداً ومقاوم للالتواء، مثالي للمطابخ والأثاث الثقيل والخزائن.",
     dimensions: "1220 × 2440 مم",
     thickness: "18 مم",
-    image: PlaceHolderImages.find(img => img.id === "product-plywood")?.imageUrl
   },
   {
     id: "product-veneer",
     title: "قشرة خشبية طبيعية",
+    icon: Award,
     description: "لمحة طبيعية فاخرة تعطي مظهراً أصيلاً للأثاث والكسوات الجدارية.",
     dimensions: "حسب الطلب",
     thickness: "0.6 مم",
-    image: PlaceHolderImages.find(img => img.id === "product-veneer")?.imageUrl
   },
   {
     id: "product-fire-resistant",
-    title: "ألواح مقاومة للحريق والرطوبة",
+    title: "ألواح مقاومة للحريق",
+    icon: ShieldAlert,
     description: "ألواح معالجة كيميائياً مخصصة للمشاريع الكبيرة والمباني العامة لضمان السلامة.",
     dimensions: "1220 × 2440 مم",
     thickness: "15 - 18 مم",
-    image: PlaceHolderImages.find(img => img.id === "product-fire-resistant")?.imageUrl
   }
 ];
 
@@ -49,49 +47,43 @@ export default function ProductsPage() {
       <Navbar />
       
       {/* Page Header */}
-      <section className="bg-[#111111] pt-40 pb-20 px-6 text-center">
-        <div className="max-w-4xl mx-auto space-y-4">
-          <h1 className="text-4xl md:text-6xl font-headline font-bold text-white">منتجاتنا</h1>
-          <p className="text-white/60 text-lg">ألواح خشبية هندسية مصنعة بدقة واحترافية.</p>
+      <section className="bg-[#0a0a0a] pt-56 pb-24 px-6 text-center">
+        <div className="max-w-4xl mx-auto space-y-6">
+          <h1 className="text-5xl md:text-8xl font-bold text-white tracking-tighter">المجموعة <span className="text-primary">الفنية</span></h1>
+          <p className="text-white/60 text-xl font-light">ألواح خشبية هندسية مصنعة بدقة واحترافية تليق بأفخم التصاميم.</p>
         </div>
       </section>
 
-      {/* Product List */}
-      <section className="py-24 px-6 max-w-7xl mx-auto">
+      {/* Product List - Iconic Grid */}
+      <section className="py-32 px-6 max-w-7xl mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
           {PRODUCTS.map((product) => (
-            <div key={product.id} className="bg-white border shadow-sm flex flex-col lg:flex-row group overflow-hidden hover:shadow-xl transition-all duration-300">
-              <div className="relative aspect-square lg:w-1/2 overflow-hidden bg-muted">
-                <Image
-                  src={product.image || ""}
-                  alt={product.title}
-                  fill
-                  className="object-cover group-hover:scale-110 transition-transform duration-700"
-                />
+            <div key={product.id} className="bg-white border p-12 flex flex-col group hover:border-primary transition-all duration-500">
+              <div className="mb-12">
+                <product.icon className="w-24 h-24 text-primary opacity-20 group-hover:opacity-100 transition-opacity" />
               </div>
-              <div className="p-8 lg:w-1/2 flex flex-col justify-center space-y-6">
+              <div className="space-y-8 flex-1">
                 <div>
-                  <h2 className="text-2xl font-headline font-bold text-primary mb-3">{product.title}</h2>
-                  <p className="text-muted-foreground leading-relaxed">{product.description}</p>
+                  <h2 className="text-4xl font-bold text-foreground mb-4">{product.title}</h2>
+                  <p className="text-muted-foreground text-lg leading-relaxed font-light">{product.description}</p>
                 </div>
-                <div className="grid grid-cols-2 gap-4 text-sm border-y py-4">
+                <div className="grid grid-cols-2 gap-8 text-base border-y py-6">
                   <div>
-                    <p className="text-black/40 font-medium">الأبعاد:</p>
+                    <p className="text-black/40 font-medium mb-1 uppercase tracking-widest text-xs">الأبعاد</p>
                     <p className="font-bold">{product.dimensions}</p>
                   </div>
                   <div>
-                    <p className="text-black/40 font-medium">السماكات:</p>
+                    <p className="text-black/40 font-medium mb-1 uppercase tracking-widest text-xs">السماكات</p>
                     <p className="font-bold">{product.thickness}</p>
                   </div>
                 </div>
                 <div className="flex gap-4 pt-4">
-                  <Button asChild className="flex-1 bg-primary text-white rounded-none hover:bg-accent">
+                  <Button asChild className="flex-1 bg-primary text-white h-14 hover:bg-accent">
                     <a href={getWhatsappUrl(product.title)} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2">
-                      <MessageCircle className="w-4 h-4" />
-                      طلب عينة
+                      <MessageCircle className="w-5 h-5" />
+                      طلب عينة فنية
                     </a>
                   </Button>
-                  <Button variant="outline" className="flex-1 rounded-none">التفاصيل</Button>
                 </div>
               </div>
             </div>
